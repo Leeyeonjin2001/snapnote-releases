@@ -3,12 +3,12 @@
     <channel>
         <title>SnapNote</title>
         <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 21 Dec 2026 15:42:36 +0900</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <title>0.1.1</title>
+            <pubDate>Sat, 26 Dec 2026 15:40:45 +0900</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Leeyeonjin2001/snapnote-releases/releases/download/v0.1.0/SnapNote-0.1.0.zip" length="2776064" type="application/octet-stream" sparkle:edSignature="j0Jqa/6PYO+F5USSuLby30XSHu9QB4WqjdWRKa3QWIMSFAeitYmucWhjwV8C/NY7A2QhFnx4IJDglmT5LZgOAQ=="/>
+            <enclosure url="https://github.com/Leeyeonjin2001/snapnote-releases/releases/download/v0.1.1/SnapNote-0.1.1.zip" length="3189780" type="application/octet-stream" sparkle:edSignature="qwkVpOc3I3kL6VIQF92alGZfEzR9INSGAWXNhkk5m0PnbD1PlXux6VXTuLs7j3EJ+6LqotHlkOHjk523Jm29Dg=="/>
         </item>
     </channel>
 </rss>
