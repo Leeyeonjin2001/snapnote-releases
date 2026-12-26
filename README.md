@@ -4,7 +4,7 @@
 
 ## 받기
 
-- [SnapNote 0.1.0 (미리 시험판) .dmg 받기](https://github.com/Leeyeonjin2001/snapnote-releases/releases/latest)
+- [SnapNote 0.1.1 (미리 시험판) .dmg 받기](https://github.com/Leeyeonjin2001/snapnote-releases/releases/latest)
 - macOS 14 이상, 애플 실리콘·인텔 맥 모두
 
 ## 처음 여는 법
@@ -17,3 +17,7 @@
 6. ⇧⌘2 로 첫 캡처
 
 아직 애플 확인을 받기 전인 시험판이라 4번이 필요해요. 곧 필요 없어져요. 고친 버전은 앱이 알아서 받아요.
+
+## 쓸 때 알아 둘 것
+
+- 폴더 이름은 Finder 말고 스냅노트 안에서 바꿔 주세요
