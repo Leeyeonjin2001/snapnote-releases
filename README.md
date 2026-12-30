@@ -4,7 +4,7 @@
 
 ## 받기
 
-- [SnapNote 0.1.1 (미리 시험판) .dmg 받기](https://github.com/Leeyeonjin2001/snapnote-releases/releases/latest)
+- [SnapNote 0.1.2 (미리 시험판) .dmg 받기](https://github.com/Leeyeonjin2001/snapnote-releases/releases/latest)
 - macOS 14 이상, 애플 실리콘·인텔 맥 모두
 
 ## 처음 여는 법
